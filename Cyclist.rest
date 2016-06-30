@@ -1,9 +1,0 @@
-Cyclist stands for two things:
-
-* A framework for building sequent-style theorem provers (mostly automatic or interactive) that employ *cyclic proof*.
-
-  This is achieved by maintaining proof objects with progress information and by using a model checker for verifying the cyclic soundness condition.
-
-* A collection of theorem provers for various logical fragments that make use of inductively defined predicates.
-
-    
